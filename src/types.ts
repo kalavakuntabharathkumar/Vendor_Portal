@@ -1,0 +1,1 @@
+export type VendorStatus='Pending'|'In review'|'Approved'|'Rejected';export interface Vendor{ id:number;company:string;contact:string;email:string;category:string;country:string;submitted:string;status:VendorStatus; risk:number; }
